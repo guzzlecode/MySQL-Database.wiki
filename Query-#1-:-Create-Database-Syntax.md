@@ -2,7 +2,7 @@
 In this section, we will learn a basic SQL Query, namely Create Database, where we will create a database into our DBMS, the following is an explanation
 
 # Query #1 : Create Database Syntax
-![Query #1](https://github.com/guzzlecode/MySQL-Database/blob/master/Query%20SQL/Query%20%231.PNG)
+![Query #1](https://github.com/guzzlecode/MySQL-Database/blob/master/Presentation%20Query%20SQL/Query%20%231.PNG)
 
 In this section, the following Query snippets can be applied
 
