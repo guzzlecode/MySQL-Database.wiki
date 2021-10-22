@@ -1,0 +1,1 @@
+Copyright © 2021 GuzzleCode Studio. All right reserved.
