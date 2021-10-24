@@ -5,3 +5,6 @@ In this first part, to be able to manage databases in the MySQL DBMS, you must u
 
 # First & Second Stage: Building Database & Access the Database
 Before managing the database, of course, we must first create a database for us to fill with data into it, [As you can see Here](https://github.com/guzzlecode/MySQL-Database/wiki/Query-%231-:-Create-Database-Syntax)
+
+# 3rd Creating Table into Database
+After creating the database in your system DBMS MySQL, you can manage data inside it, Make sure you have access to the database we mean, [As you can see Here](https://github.com/guzzlecode/MySQL-Database/wiki/3rd-Creating-Table-into-Database)
