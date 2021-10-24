@@ -1,4 +1,4 @@
-# Hi, Everyone
+# Hi, Coders!
 In this section, we will learn a basic SQL Query, namely Create Database, where we will create a database into our DBMS, the following is an explanation
 
 # Query #1 : Create Database Syntax
