@@ -12,6 +12,6 @@ CREATE DATABASE db_campus;
 
 Here's an example of its application
 
-![Execute Query #1](https://github.com/guzzlecode/MySQL-Database/blob/master/Execute%20Query/Execute%20Query%20%231.PNG)
+![Execute Query #1](https://github.com/guzzlecode/MySQL-Database/blob/master/Execute%20Query/Execute%20Query%20%231.gif)
 
 Well Done.
