@@ -34,5 +34,11 @@ If we have found the database is already available in the MySQL DBMS, we can sim
 
 ![Using Database](https://github.com/guzzlecode/MySQL-Database/blob/master/Execute%20Query/Using%20Database.gif)
 
+In this section, the following Query snippets can be applied
+
+```.sql
+USE db_campus;
+```
+
 Notes: <br/>
 **If you have successfully accessed the database, make sure you don't access another database, because it will potentially make mistakes when managing the data in it, either when creating tables, but the table is not in the database in question, it happens very often, so make sure you have accessed the database. What is meant is**
